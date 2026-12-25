@@ -4,7 +4,7 @@ h1,h2,h3{font-stretch:120%;line-height:1.1;margin:0 0 .6em}h1{font-size:clamp(2r
 a{color:inherit}img{max-width:100%;display:block}
 header,footer{background:var(--k);color:var(--w);padding:1rem 5vw}
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;border-bottom:3px solid var(--b)}
-nav{display:flex;gap:1.2rem}nav a{text-decoration:none;padding:.4rem 0}nav a:hover{box-shadow:0 2px var(--b)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:1.2rem}nav a{text-decoration:none;padding:.4rem 0}nav a:hover{box-shadow:0 2px var(--b)}
 .logo{font-weight:800;font-stretch:125%;font-size:1.3rem;text-decoration:none}.logo b{color:#c2334f}.logo img{height:40px}
 section{padding:3.5rem 5vw}
 .hero{min-height:72vh;display:flex;align-items:center;color:var(--w);background:linear-gradient(110deg,var(--k) 58%,var(--b) 58% 76%,var(--k) 76%) center/cover}

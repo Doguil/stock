@@ -2,7 +2,7 @@ const q = new URLSearchParams(location.search), main = $("main");
 const wa = t => CFG.whatsapp ? `https://wa.me/${CFG.whatsapp}?text=${encodeURIComponent(t)}` : "?p=contactos";
 const hello = "Olá! Gostaria de obter informações sobre as vossas viaturas.";
 const ext = (url, label, cls="") => url ? `<a class="btn ${cls}" href="${esc(url)}" target="_blank" rel="noopener">${label}</a>` : "";
-$("header").innerHTML = `<a class="logo" href="index.html">${brand()}</a><nav><a href="index.html">Início</a><a href="?p=viaturas">Viaturas</a><a href="?p=sobre">Sobre Nós</a><a href="?p=contactos">Contactos</a></nav>`;
+$("header").innerHTML = `<a class="logo" href="index.html">${brand()}</a><nav><a href="index.html">Início</a><a href="?p=viaturas">Viaturas</a><a href="?p=sobre">Sobre Nós</a><a href="?p=contactos">Contactos</a><a class="btn" href="admin.html">Entrar</a></nav>`;
 $("footer").innerHTML = `<div class="logo">${brand()}</div><p>Há sempre um carro para si.</p><p>${ext(CFG.instagram,"Instagram","line")} ${ext(CFG.whatsapp&&wa(hello),"WhatsApp","line")}</p><p>${esc(CFG.email)} ${esc(CFG.local)}</p>`;
 $(".float").href = wa(hello);
 

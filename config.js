@@ -2,8 +2,8 @@
 const CFG = {
   supabaseUrl: "https://O-SEU-PROJETO.supabase.co",
   supabaseKey: "A-SUA-CHAVE-ANON-PUBLICA",   // nunca a service_role
-  whatsapp: "351961265444",   // ex.: "351912345678"
-  instagram: "https://www.instagram.com/rodrigojoiia/",  // ex.: "https://instagram.com/oseuperfil"
+  whatsapp: "",   // ex.: "351912345678"
+  instagram: "",  // ex.: "https://instagram.com/oseuperfil"
   email: "",
   local: "",
   logo: "",       // ex.: "logo.png"
